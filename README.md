@@ -8,7 +8,7 @@ Personal portfolio website for **Arya Ojha**, an AI Engineer based in India. Fea
 - **Glassmorphism UI** — frosted glass effects with backdrop blur throughout the page
 - **GSAP Animations** — smooth entrance animations on hero text and elements
 - **Click Splatter Effect** — particles burst from click points
-- **Project Showcase** — hover-to-reveal project previews (Pragyasetu, YT_Chat, Bithub)
+- **Project Showcase** — hover-to-reveal project previews (Pragyasetu, YT_Chat, Pico_cli)
 - **Slide-in Menu** — minimal sidebar navigation with smooth scroll-to-section
 - **Fully Responsive** — adapts from desktop to mobile with tailored breakpoints
 
